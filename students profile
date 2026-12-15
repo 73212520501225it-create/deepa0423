@@ -9,7 +9,7 @@
     <h1>Welcome to My Profile</h1>
 
     <h2>About Me</h2>
-    <p>My name is Deepalakshmi.</p>
+    <p>My name is Deepalakshmi.</p1>
     <p>I am a student. I love learning programming.</p>
 
     <h2>My Skills</h2>
@@ -19,11 +19,11 @@
         <li>Java</li>
     </ul>
 
-    <h2>My Education</h2>
+    <h2>My Educations</h2>
     <p>I am interested in computer science.</p>
 
-    <h2>Contact</h2>
-    <p>Email: example@gmail.com</p>
+    <h2>Contacts</h2>
+    <p>Email: example@gmail.com</p1>
 
 </body>
 </html>
