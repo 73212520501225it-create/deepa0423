@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+</head>
+<body>
+
+    <h1>Welcome to My Profile</h1>
+
+    <h2>About Me</h2>
+    <p>My name is Deepalakshmi.</p>
+    <p>I am a student. I love learning programming.</p>
+
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>Python</li>
+        <li>Java</li>
+    </ul>
+
+    <h2>My Education</h2>
+    <p>I am interested in computer science.</p>
+
+    <h2>Contact</h2>
+    <p>Email: example@gmail.com</p>
+
+</body>
+</html>
